@@ -43,8 +43,11 @@ that machine.
   and check its model and LoRA are in a ComfyUI model folder first:
   - Two newer setups, one for quality and one for speed. Neither had been used for a whole Builder video yet: render one
     test scene and show the user before a batch.
-    - High quality: Hybrid DMAD PDMD, `Minimax-H3-Hybrid-DMAD-PDMD_int8.safetensors` (OliviaRossi, Hugging Face
-      `OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD`), no LoRA, 8 steps, CFG 1, euler/simple, shift 12/3 (the author's card).
+    - High quality: PRISM DMAD PDMD (OliviaRossi's merge of Singularity v2 and 10Eros Max, distillation built in),
+      `PRISM_DMAD_PDMD_w6a8_g32.safetensors` or the int8 `PRISM_DMAD_PDMD_int8.safetensors`. No LoRA, 8 steps,
+      euler/simple, shift 12/3; the w6a8 file loads through the plain UNETLoader. It lights a "dark aisle" bright blue and
+      adds a ceiling grid and an exit sign unless the ceiling and far end are written out (plain black ceiling, far end
+      falling into darkness). Not the similarly named Hybrid DMAD PDMD, a different model.
     - Fast: pi-H3, the fl2va base plus `pi_h3_2step_dwd_adapter_int8_convrot` (2 steps; there is a 4-step adapter too),
       through ComfyUI-piFlow v1.4.0 (`pi-Flow Scheduler`, `DWD Decode`). Image to video only, no reference to video.
       Keep Sol attention off it for small faces, which it smears.
