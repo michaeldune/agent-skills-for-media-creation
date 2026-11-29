@@ -38,9 +38,40 @@ Per segment also set: `minimax_h3_mode = "reference_to_video"`, `video_prompt_ty
 `minimax_h3_prompt_origin = "manual"`, `lyric_no_lip_sync` (true for cutaways), `lyric_singers` (`["singer"]` or `[]`),
 and delete `minimax_h3_prompt_reference_binding`.
 
+## Image to video (start stills, H3 Studio)
+
+The newer projects render each scene from a start still in `image_to_video` mode. The prompt is an alignment line and
+three sections:
+
+```
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: [Shot 1] {shot text}
+overall_soundscape: {one line of sound}
+non_diegetic_music: None.
+```
+
+A sung shot that worked: "Live-action film footage in the candlelit winter ballroom ... exactly as in <Picture 1>. (S1)
+{the singer}, {appearance}, sings in a bright, breathless tenor voice to his dance partner, his eyes on her face, his
+lips and jaw forming every word: <d>[English] {lyric line}</d> The instant that line ends his lips close completely and
+all singing motion stops; for the remainder of the shot he stays silent with his lips closed, still dancing, and sings
+only that line, once. The camera pushes in with small amplitude at slow speed."
+
+- The still sets the framing, the people and the place, and the brief and the sound line can add to it: "concert
+  footage" with "drums, bass, guitar and synth" in the sound line put invented players behind a guitarist. For a solo
+  shot write "footage of the {player}, alone" and one instrument in `overall_soundscape`; for a duo, "the only two
+  players in the shot". Give an empty aisle or kit in the still an end state ("the aisle stays empty") and a bystander
+  something to do ("stands still with his arms folded").
+- A non-singer facing the camera lip-syncs the vocal even when the prompt keeps the lips closed. Mask the scene to its
+  own instrument, or use a still where that face is turned away (an over-the-shoulder of the singer).
+- Start stills: 16:9 (a 2752x1536 still is fine, 1344x768 is enough), lips closed, and every face that matters about
+  90 px or taller in the render. Never put two scenes in a row on the same still (the same push-in on the same still
+  twice reads as an editing glitch), so make enough of them: 14 stills for 75 scenes was too few. Which still a scene
+  renders from: `references/h3-studio.md`, Start stills.
+
 ## Shot text that worked
 
-Write plain, positive description. Use none of "no", "not", "never", "without" outside the lyric tag.
+Write plain, positive description of what is in the frame. Name objects, people and effects only as present: "no sparks, no smoke" produced literal sparks, and "no other musician" left invented players in place. This holds over minimax-h3-prompt's advice to name a failure as a prohibition, which applies to speech, not to picture content.
 
 Singer, lip-synced:
 
@@ -198,5 +229,6 @@ guitarist who sings backup. One take only.
   `<Subject N>` to match. Render All refused a whole batch because two scenes listed the same performers in a different
   order ("<Picture 1> names keyboardist, but that subject is now <Picture 2>"). Assert the order in the generator, and
   render a 5-6 scene test of each shot type before the full batch.
-- One take proves nothing about a sentence: the same prompt and seed re-render differently. Do not tell the user a phrase
-  caused a fault unless a control reproduces it.
+- One take proves nothing about a sentence. Before telling the user a phrase caused a fault, render a control on the
+  same seed with only that phrase changed, after `POST /free` with `free_memory` true, and check `execution_cached` is 0
+  in `/history` (a cached run only re-encodes the last result).

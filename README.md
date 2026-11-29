@@ -17,7 +17,7 @@ written up from what actually worked on real renders.
 | Skill | What it does |
 |---|---|
 | [`minimax-h3-prompt`](skills/minimax-h3-prompt/) | Writes MiniMax H3 video prompts as structured briefs instead of prose: SimpliGen H3 presets, ComfyUI H3 nodes or the API. Covers dialogue and singing shots, keeping a character's or product's look from reference images, multi-character wide shots, and the usual failures (wrong people, drifting camera, mouths that keep moving after the line ends). Includes a design-sheet and "character PV" recipe. |
-| [`vrgdg-music-video-builder`](skills/vrgdg-music-video-builder/) | Makes or fixes a lip-synced music video with the VRGDG Music Video Builder (comfyui-vrgamedevgirl) on ComfyUI with MiniMax H3: scene prompts, performer rotation, checking every cut against the vocal stem, splitting scenes, and verifying the final stitch. Ships three helper scripts. |
+| [`vrgdg-music-video-builder`](skills/vrgdg-music-video-builder/) | Makes or fixes a lip-synced music video with the VRGDG Music Video Builder (comfyui-vrgamedevgirl) or VRGDG H3 Studio on ComfyUI with MiniMax H3: scene prompts, start stills, performer rotation, checking every cut against the vocal stem, per-scene audio masks, splitting scenes, verifying the final stitch, and finishing (captions, upscale). Ships three helper scripts. |
 | [`ai-filmmaker-director`](skills/ai-filmmaker-director/) | A model-agnostic shot-planning layer: intent, one beat per shot, framing, camera, performance, light, sound, continuity and end state. Plans the shot, then hands off to a model-specific skill when one is installed. |
 
 ## Install
@@ -41,7 +41,7 @@ Or copy a folder from `skills/` into your agent's skills directory (for Claude C
 - `minimax-h3-prompt` and `ai-filmmaker-director` are instructions only. They need a way to run the model: SimpliGen,
   ComfyUI with the MiniMax H3 nodes, or the MiniMax API.
 - `vrgdg-music-video-builder` needs a plain ComfyUI install with the comfyui-vrgamedevgirl and ComfyUI-KJNodes packs and
-  the MiniMax H3 reference-to-video model. Its scripts need Python with `av` (PyAV), `numpy` and `opencv-python`.
+  the MiniMax H3 models (image to video, or reference to video), or VRGDG H3 Studio on top of that ComfyUI. Its scripts need Python with `av` (PyAV), `numpy` and `opencv-python`.
   Timings in the skill are from an RTX 4070 Ti 12 GB with 32 GB of RAM.
 
 ## Related skills that are not in this repository

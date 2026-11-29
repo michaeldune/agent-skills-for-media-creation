@@ -41,14 +41,18 @@ common word.
   found ones more precise. Separate when lines go missing, not when they are merely mistimed.
 - Transcription is still the right tool for the other question: WHETHER the singer sang the written words.
 - Do not move a line into a loud stretch the transcriber left untranscribed: that stretch may be wordless vocalising.
+- An echo written in `lyrics.txt` may be sung by a backing singer or not at all: one song never sang its echoes and
+  another did. Check each one on the stem before giving it a lip-synced shot.
 
 ## Times taken by ear
 
 A time someone calls out while listening to the whole song carries reaction latency: in one test the by-ear line starts
 ran 0.5-1.1 s later than the onsets measured on the vocal stem, because a listener marks the first intelligible word and
-a recogniser the first vocal sound. Treat a by-ear time as plus or minus a second. To check a disputed line without that
-latency, cut a clip that starts exactly at the claimed time and ask whether it opens on the word or before it; those
-readings matched the recognisers to a tenth of a second.
+a recogniser the first vocal sound. It can also be a typo or a whole shot away: on one song the lyric times given were
+4-5 s late, and on another two fault times were the shots about 5 s later. Treat a line time as plus or minus a second
+and a fault time as pointing at the shots around it; look at those before re-rendering. To check a disputed line
+without the latency, cut a clip that starts exactly at the claimed time and ask whether it opens on the word or before
+it; those readings matched the recognisers to a tenth of a second.
 
 ## Move a cut
 

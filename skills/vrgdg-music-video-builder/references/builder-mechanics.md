@@ -68,5 +68,7 @@ refused. A changed prompt is checked only for picture count and for subject name
   and never start a second server on the same port.
 - LM Studio (only if the user asks for the local runner): the Builder sends its own context length and a mismatch loads a
   second model instance; thinking models crawl on text steps; the prompt step needs a vision model.
-- Free the GPU when finished: `POST /free` with `{"unload_models":true,"free_memory":true}`.
+- Free the GPU after every batch, before the GPU goes back to other work: `POST /free` with
+  `{"unload_models":true,"free_memory":true}`. A ComfyUI left holding the H3 model after an overnight batch made a
+  still in another app take 32 min instead of about 5.
 - Copy finished clips, the session file and the stitch to a durable folder before the session ends.
