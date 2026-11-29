@@ -1,7 +1,11 @@
 # Driving VRGDG H3 Studio
 
 H3 Studio is a desktop app that runs the Builder's front end with its own backend and renders through a plain ComfyUI on
-8188. Its window and `http://127.0.0.1:8190/` show the same Builder. It updates itself and has no Wizard button.
+8188. Its window and `http://127.0.0.1:8190/` show the same Builder. It has no Wizard button. It updates only when
+someone clicks Menu > Check for Updates (never during a job), so before a new video compare its version (the MCP
+`initialize` reply, or the exe's version) with the latest release at `github.com/nvmax/VideoBuilderH3`; one install sat
+nine releases behind. A release can need a newer comfyui-vrgamedevgirl pack (0.1.34 wants 10.0.11), so update the pack
+and restart ComfyUI with it.
 
 ## The one rule
 
