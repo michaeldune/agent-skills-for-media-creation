@@ -101,7 +101,7 @@ product line-up.
 
 ```text
 subject_definitions:
-<Subject 1> is the small dark club stage environment in <Picture 1>, featuring a low riser, Marshall amplifier stacks, monitor wedges and tangled cables on the floor, an overhead lighting truss, and thick haze lit by blue and magenta beams.
+<Subject 1> is the small dark club stage environment in <Picture 1>, featuring a low riser, amplifier stacks, monitor wedges and tangled cables on the floor, an overhead lighting truss, and thick haze lit by blue and magenta beams.
 <Subject 2> is the lead singer in <Picture 2>, a woman in her late twenties with long straight brunette hair, wearing a deep-red velvet biker jacket over a black top, standing at a microphone on a stand.
 <Subject 3> is the guitarist in <Picture 3>, a young woman with long natural ginger-red hair wearing an open green and black flannel shirt, playing a glossy black Les Paul electric guitar.
 

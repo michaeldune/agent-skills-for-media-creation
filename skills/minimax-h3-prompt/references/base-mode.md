@@ -50,6 +50,16 @@ How the reference pictures align with the target video — <Picture 1> (from [Sh
 The instruction must be the **first line** of the prompt, followed by one blank
 line before the core fields.
 
+**FL2VA: write out what the camera reveals between the two pictures.** H3 sees
+only the two frames, so anything the move shows that neither frame holds is
+borrowed from the other picture. A 5 s move that started on a close-up inside a
+roastery, pulled back over the whole building and glided on to a cafe drew the
+roastery with the cafe's striped awning and tables on two seeds (2026-12-06), so
+a new seed does not fix it. Writing out the outside of the first scene ("a small
+red-brick building with a chimney, sacks of beans at its side, a cart of coffee
+bags, and only the roaster working there") gave the right building on the same
+seed. Describe what stands there and who is there, as you would for a still of it.
+
 ## Worked T2VA example
 
 ```text
@@ -77,9 +87,23 @@ Write the move as natural English action within the shot, giving motion type +
 amplitude + speed where it matters — medium amplitude and normal speed can be
 left unsaid. Name **one** move per shot and say what visibly changes as a result.
 
+For an effect built from two moves at once, describe the picture, not the
+mechanism: H3 renders the mechanism it is told. "The camera pulls back while
+the lens zooms in" gave a plain pull-back instead of a dolly zoom, and "the
+camera rolls" turned her sideways together with the room (2026-11-29). "Her
+head and shoulders fill the same part of the frame in every frame; only the
+room behind her grows" gave a real dolly zoom on the retake.
+
 ## On-screen text
 
 If the shot needs legible text — a sign, a title, a screen — state it explicitly
 and quote it exactly. Text is one of the least reliable things to render, so
 expect to generate several takes and keep the one where it reads correctly, and
 avoid making a shot depend on text that has to be perfect.
+
+When writing is the subject of the shot (a notebook page, a form, a sign),
+quote its actual short words: "looping scribble that cannot be read" gave a page
+of gibberish that read as wrong at a glance (2026-12-05). Keep "no readable
+text" for backgrounds. A hand marking a page needs the mark's place too ("a
+tick inside the box at the right end of the row"); "draws a tick in a box" put
+the ticks in the middle of the sheet.

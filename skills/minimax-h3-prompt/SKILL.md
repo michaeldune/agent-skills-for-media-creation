@@ -158,6 +158,13 @@ frame left"), and say what stands beside a lone subject rather than who must
 not appear. The sound line works the same way (see "The soundscape can add
 people" under Sound).
 
+**Describe the background, or H3 furnishes it.** A band room described only
+vaguely came back with logo-bearing amp stacks behind the player on 4 of 6
+close-ups, and adding "no amplifiers, no speaker cabinets" did not remove them
+(2026-12-05). Describe the background as one plain surface ("an empty flat wall
+of plain grey blocks filling the whole background, with nothing standing in
+front of it") and leave the unwanted thing unnamed everywhere in the shot.
+
 **Keep the eyes off the lens.** An eye line to someone off screen renders as
 a look into the lens: "looks straight at him" did it in a single close-up,
 and a short prompt with no acting in it stared blank into the lens from 3 s.
