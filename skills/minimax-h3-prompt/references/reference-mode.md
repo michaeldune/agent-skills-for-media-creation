@@ -184,6 +184,11 @@ per arm):
   against 0.71-0.89% for WAV. Words and pitch were unchanged. That is a
   measurement of lost top end, not a listening test.
 
+**Test a voice reference on an original character.** H3 knows a famous
+actor's voice and uses it in place of the reference: every voice-sample arm on
+a famous TV character came out in the actor's own voice (2026-12-17). Pick a
+face with no real-world voice, or the test cannot show what the reference does.
+
 ## Practical notes
 
 - **One reference per person** is what makes a cast shot work. Purpose-built
@@ -191,6 +196,13 @@ per arm):
   the wrong framing and lighting into the new shot.
 - **State each subject's position** ("stage left", "behind and slightly left of")
   and say explicitly that everyone stays in place, or they wander.
+- **A recurring prop needs its own picture.** Described only in text, a brake
+  lever changed design every shot (a stick, a fork, a twin prong); a clean
+  product still of it as an extra `<Picture N>`, defined as its own subject and
+  marked `fully_preserved`, held it across 21 shots (2026-12-15). The cost: in
+  close shots where the prop is off screen, H3 tends to tack a cut to the prop
+  onto the last few frames, so step through each take's tail and trim before
+  the cutaway.
 - For a performer singing a supplied song, use the vocal-stem route above. A wide
   with no visible mouths still belongs over an instrumental passage.
 - Reference encoding costs real time. Six references took ~1m40s on a distilled

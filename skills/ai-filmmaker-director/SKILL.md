@@ -144,6 +144,13 @@ tone, a distant car. She ends looking directly at the doorway, motionless."
 "Change only her pose so that she stands with both arms crossed. Keep her face, hairstyle, clothing, body
 proportions, camera angle, background, lighting and colour grade as they are."
 
+A back view edited from a front picture copies the front's pose and the base picture's fabric. "Arms relaxed at
+his sides" still gave crossed arms or a hand on the hip on 4 of 21 backs; "Both of her arms hang straight down
+at her sides, her hands empty and open beside her thighs. The back of her head is square to the camera." fixed
+all four (2026-12-08). For a patterned garment, name its overall tone ("reads as a mid olive-green patterned
+fabric") plus "the same dress as in the reference picture, now seen from the back"; listing the print's colours
+alone gave a near-plain dress.
+
 ## Sequences
 
 For a scene, write a shot list first: establishing, character introduction, main action, reaction, detail or
@@ -180,6 +187,13 @@ shots.
 
 Does the next shot open where the last one ended, and is screen direction consistent? Avoid cutting between two
 near-identical setups; change size or angle so the cut reads as intended.
+
+### Check stills and takes for props
+
+Judge every prop in a location still against the people who will use it: tables, chairs, doors and counters at
+human size. Two of three generated kitchens had doll-sized tables that two adults could not sit at (2026-12-10).
+On a finished take, check known props against their real design (size, number of doors, what shows through an
+opening) as well as faces, outfits and lines, and look at full-size frames, not small tiles.
 
 ## Keep settings out of the prose
 

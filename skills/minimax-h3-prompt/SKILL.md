@@ -164,6 +164,15 @@ close-ups, and adding "no amplifiers, no speaker cabinets" did not remove them
 (2026-12-05). Describe the background as one plain surface ("an empty flat wall
 of plain grey blocks filling the whole background, with nothing standing in
 front of it") and leave the unwanted thing unnamed everywhere in the shot.
+The same goes for a surface and for an open door: a white trainer from one
+character's outfit turned up on a spaceship console until the console top was
+"crowded only with levers, switches and dials", and an open police-box door
+showed a shallow blue cupboard until it said "only bright warm white light,
+nothing of the inside is visible" (2026-12-08).
+
+**Give a known object its size in parts.** A police box named and described
+came back about twice as wide, with extra door panels; "only two doors wide,
+about as wide as two people standing side by side" fixed it (2026-12-08).
 
 **Keep the eyes off the lens.** An eye line to someone off screen renders as
 a look into the lens: "looks straight at him" did it in a single close-up,
@@ -182,7 +191,9 @@ Then all spoken content goes inside `<d>[Language] The actual words.</d>` with a
 real language tag (Arabic, Chinese, English, French, German, Italian, Japanese,
 Korean, Portuguese, Russian, Spanish). Reproduce the words verbatim — never
 translate or paraphrase inside `<d>`. Place each line after the action or event
-that motivates it in the timeline, not before it.
+that motivates it in the timeline, not before it. Write an acronym spelled out
+with hyphens: "through MCP" was heard as "MCCP", and "M-C-P" came out clean on
+the next take (2026-12-13).
 
 Two details that fix visible artefacts: **describe the lips closing and the
 speaking motion ceasing** when a line ends, or the mouth keeps moving; and for
@@ -256,6 +267,24 @@ score, write `None.` rather than omitting the field.
   fault survives a seed change, it is in the inputs: look for anything in the
   brief that names the intruder.
 
+**Without reference pictures, words hold sets but not faces.** In two
+text-to-video films of 15 clips each (2026-12-07), sets, props and every
+written line came out right from words alone, but people did not: a named TV
+character with a full description got the face and voice of a different actor
+who played the same role, adding the intended actor's name changed neither,
+the same description drew a different man in most clips, and "prominent ears"
+came back as a caricature in every close-up. For anyone who recurs, attach a
+picture per person and use Ref2VA.
+
+**Colour words set the whole clip's look.** Shots with fantasy light drifted
+from photographic to painted: "a sky of bright green and violet aurora" and
+whales "glowing from within" came back as a saturated painting (2026-12-08).
+"Real location footage ... filmed at night on a digital cinema camera in low
+natural light, muted natural colour, fine film grain", "a faint, soft band of
+pale green aurora" and a real animal ("humpback whales ... photoreal with wet
+grey skin") gave a photographic clip on the first retake. Describe fantasy
+light as dim, and name the real thing it is built on.
+
 ## Step 4 — Check it before spending GPU time
 
 A brief is cheap to fix and a render is not. Before submitting, confirm:
@@ -282,7 +311,13 @@ After the render: transcribe it and compare the words with the line (Whisper
 invents phrases such as "thank you for watching" on noise, so watch the mouth
 before calling a sound speech), check the eyes against the lens, and compare
 frame 3 with each reference picture, since a clip can open on a reference
-photo and dissolve into the scene without a hard cut.
+photo and dissolve into the scene without a hard cut. Count heads on every
+take: a two-hander stepping out of a doorway grew a second copy of one
+character while the first stayed in the doorway (2026-12-08). Check known props
+against their real design (size, number of doors, what shows through an
+opening) on full-size frames, not small tiles. And step through the last
+frames: H3 can tack a cut to a referenced prop onto the end of a shot (see
+"Practical notes" in `references/reference-mode.md`).
 
 ## What this buys you, and when to reach for it
 
